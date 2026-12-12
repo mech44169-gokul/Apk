@@ -1,16 +1,3 @@
-plugins { id 'com.android.application' }
-
-android {
-    namespace 'com.streetfreedom.game'
-    compileSdk 35
-    defaultConfig {
-        applicationId 'com.streetfreedom.game'
-        minSdk 23
-        targetSdk 28
-        versionCode 1
-        versionName '1.0'
-        externalNativeBuild { cmake { cppFlags ''; arguments '-DANDROID_STL=none' } }
-        ndk { abiFilters 'arm64-v8a', 'armeabi-v7a' }
-    }
-    externalNativeBuild { cmake { path 'src/main/cpp/CMakeLists.txt'; version '3.22.1' } }
+plugins {
+    id 'com.android.application' version '8.7.3' apply false
 }
